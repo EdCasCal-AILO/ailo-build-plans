@@ -10,7 +10,6 @@ Each plan says what a tool does, how it looks and how to check it. Leave out wha
 
 - [Understand an official letter](ideas/carta/plan.en.md): A long letter arrives from an office and it's hard to tell whether it asks for something, whether there's anything to pay, or by when. This tool reads it, answers those three questions in plain words, and puts the exact sentence from the letter next to each answer.
 - [School notices in your calendar](ideas/avisos/plan.en.md): The school sends a long notice, and what matters is buried in it: which day, what time and what to bring. This tool pulls out each date with the sentence it came from, warns when something doesn't add up, and gets it ready for the calendar.
-- [Hide private details before you share](ideas/tachar/plan.en.md): You send a receipt or a statement, and your account number, your address or a face goes with it. Drawing a bar on top isn't always enough: the text may still be underneath. This tool makes a new copy where the hidden parts no longer exist.
 - [Dispute a charge you don't recognize](ideas/cargo/plan.en.md): A charge shows up that you didn't make. You have to explain it in writing, and the proof is scattered across screenshots, emails and receipts. This tool puts it in order and makes one PDF: the letter, the facts by date, and the numbered proof.
 - [Your team's weekly shifts](ideas/horario/plan.en.md): Whoever runs a small business plans shifts on paper or in the group chat, and there's always a gap or someone in two places at once. Here you build the week, see what's missing, and send a picture people can read on their phone.
 - [No more surprise renewals](ideas/renovaciones/plan.en.md): The free trial that turns paid, the charge that comes once a year, the service nobody uses anymore. You write down each subscription once, and your own calendar warns you a few days before each charge.
@@ -26,6 +25,7 @@ Each plan says what a tool does, how it looks and how to check it. Leave out wha
 
 ### Tools you can already use
 
+- [Hide private details before you share](tools/tachar/plan.en.md): You send a receipt or a statement, and your account number, your address or a face goes with it. Drawing a bar on top isn't always enough: the text may still be underneath. This tool makes a new copy where the hidden parts no longer exist.
 - [Sign a PDF](tools/firmar/plan.en.md): For signing, filling in and dating a document without printing it or uploading it anywhere.
 - [Convert files](tools/convertir/plan.en.md): For turning photos, documents, spreadsheets, audio and video into another format, or making them smaller, without uploading them.
 - [Scan your papers](tools/papeles/plan.en.md): For turning photos of papers into one straight, clean, light PDF.
@@ -49,7 +49,6 @@ Cada plan dice qué hace una herramienta, cómo se ve y cómo comprobarla. Quita
 
 - [Entiende una carta oficial](ideas/carta/plan.es.md): Llega una carta larga de una oficina y no se sabe si pide algo, si hay que pagar o hasta cuándo. Esta herramienta la lee y contesta esas tres cosas con palabras simples, y al lado de cada respuesta pone la frase exacta de la carta.
 - [Avisos de la escuela a tu calendario](ideas/avisos/plan.es.md): La escuela manda un aviso largo y en medio va lo que importa: qué día, a qué hora y qué llevar. Esta herramienta saca cada fecha con la frase de donde salió, avisa si algo no cuadra y la deja lista para el calendario.
-- [Tapa tus datos antes de compartir](ideas/tachar/plan.es.md): Mandas un recibo o un estado de cuenta y ahí van tu número, tu dirección o una cara. Pintar una raya encima no siempre sirve: el texto puede seguir debajo. Esta herramienta hace una copia nueva donde lo tapado ya no existe.
 - [Reclama un cargo que no reconoces](ideas/cargo/plan.es.md): Aparece un cobro que no hiciste. Hay que contarlo por escrito y las pruebas están repartidas entre capturas, correos y recibos. Esta herramienta las pone en orden y hace un solo PDF: la carta, los hechos por fecha y las pruebas numeradas.
 - [Los turnos de tu equipo](ideas/horario/plan.es.md): Quien lleva un negocio pequeño arma los turnos en papel o en el chat, y siempre hay un hueco o alguien dos veces a la misma hora. Aquí se arma la semana, se ve lo que falta y se manda una imagen que se lee en el teléfono.
 - [Que no te cobren por sorpresa](ideas/renovaciones/plan.es.md): La prueba gratis que se vuelve de pago, el cobro que llega una vez al año, el servicio que ya nadie usa. Anotas cada suscripción una vez y tu propio calendario te avisa unos días antes de cada cobro.
@@ -65,6 +64,7 @@ Cada plan dice qué hace una herramienta, cómo se ve y cómo comprobarla. Quita
 
 ### Herramientas que ya puedes usar
 
+- [Tapa tus datos antes de compartir](tools/tachar/plan.es.md): Mandas un recibo o un estado de cuenta y ahí van tu número, tu dirección o una cara. Pintar una raya encima no siempre sirve: el texto puede seguir debajo. Esta herramienta hace una copia nueva donde lo tapado ya no existe.
 - [Firma un PDF](tools/firmar/plan.es.md): Para firmar, llenar y fechar un documento sin imprimirlo ni subirlo a ningún lado.
 - [Convierte archivos](tools/convertir/plan.es.md): Para pasar fotos, documentos, hojas de cálculo, audio y video de un formato a otro, o hacer que pesen menos, sin subirlos.
 - [Escanea tus papeles](tools/papeles/plan.es.md): Para convertir fotos de papeles en un solo PDF derecho, limpio y ligero.

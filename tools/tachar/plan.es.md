@@ -25,6 +25,8 @@ Un PDF, una foto o una captura, con todas sus páginas a la vista.
 Reglas:
 - Si el PDF tiene contraseña, la pide y no la guarda.
 - El original nunca se cambia.
+- Varios archivos a la vez se juntan en el orden en que llegan. Tope: 200 páginas.
+- Si hay algo tapado sin guardar, avisa antes de salir: aquí no queda nada guardado.
 
 Comprobación: Un PDF de 20 páginas abre y se recorre sin trabarse.
 
@@ -33,9 +35,11 @@ Comprobación: Un PDF de 20 páginas abre y se recorre sin trabarse.
 Arrastrar crea un rectángulo negro. Se mueve, se estira y se quita.
 
 Reglas:
-- Tocar una palabra la tapa entera, con un poco de margen: que no asome ninguna letra.
+- Tocar una palabra la tapa entera, con un poco de margen: que no asome ninguna letra. En una foto o donde no hay palabra, dice que arrastres.
 - Negro sólido siempre. Lo borroso o lo pixelado a veces se puede recuperar.
-- Deshacer y rehacer, y zoom con dos dedos.
+- En «Tapar», un dedo dibuja y dos mueven y acercan la página. En «Mover», un dedo mueve la página, no la caja.
+- Una caja se toca para elegirla: se arrastra, se estira por las esquinas o se quita. Hay deshacer y rehacer.
+- También con el teclado: Enter pone una caja, las flechas la mueven y Suprimir la quita.
 
 Comprobación: Se tapa una palabra en una página girada y queda en su sitio.
 
@@ -45,7 +49,10 @@ Opcional. Escribes un nombre o un número y se tapa en todas las páginas. Neces
 
 Reglas:
 - Ignora mayúsculas, acentos, espacios y guiones: «4417 2210» también encuentra «4417-2210».
-- Muestra cada lugar antes de tapar y dice cuántos son.
+- Ignorar espacios da resultados falsos: «ana» sale en «pan amor». Un nombre que cruza un espacio solo cuenta si empieza al principio de una palabra y termina al final de otra.
+- Dice cuántos lugares hay y muestra cada uno, en la página y en una lista, con las palabras de al lado. Se puede dejar alguno fuera.
+- Una biblioteca de PDF da el ancho del renglón, no el de cada letra. Para tapar justo «4417», recorre las instrucciones de dibujo y suma el ancho de cada letra. Lo escrito en formularios también cuenta.
+- Un número cortado entre dos renglones lleva una caja en cada uno.
 - En una foto o una página escaneada no hay texto que buscar: lo dice, y se tapa a mano.
 
 Comprobación: Un número que sale en dos páginas queda tapado en las dos.
@@ -57,6 +64,9 @@ Opcional. Propone correos, teléfonos, números largos y códigos QR. Necesita: 
 Reglas:
 - Solo propone. La persona acepta cada uno.
 - Nunca dice «ya está todo»: dice «revisa cada página».
+- Las cuentas van primero, luego correos, teléfonos y códigos. Lo que se repite sale una vez e indica en cuántos lugares aparece.
+- Un número largo tiene 6 cifras o más. Fechas, años e importes no cuentan.
+- No todos los navegadores traen un lector de QR. Basta con encontrar sus tres cuadros de las esquinas: no hace falta leerlo.
 
 Comprobación: En la hoja de prueba propone el correo y la cuenta, y no tapa nada solo.
 
@@ -66,17 +76,20 @@ Cada página se vuelve a dibujar como imagen, con lo negro ya pintado, y con esa
 
 Reglas:
 - Todas las páginas pasan por ahí, también las que no se tocaron: un PDF puede llevar el mismo texto escondido en otra parte.
-- El archivo nuevo no lleva autor, fecha, ubicación, comentarios, adjuntos ni campos de formulario.
-- Avisa antes: en la copia ya no se puede seleccionar el texto.
+- El negro se pinta en puntos enteros, siempre hacia afuera, antes de guardar la imagen. Medio punto deja ver el borde de una letra.
+- El archivo nuevo no lleva autor, fecha, ubicación, comentarios, adjuntos ni campos de formulario. Las bibliotecas de PDF ponen su nombre y la fecha por su cuenta: hay que desactivar eso.
+- Avisa antes de guardar: en la copia ya no se puede seleccionar el texto.
 
 Comprobación: En el PDF nuevo, buscar o copiar el número tapado no da nada.
 
 ### Parte 6: Comprobarlo antes de guardar
 
-La herramienta abre su propia copia y busca lo que se tapó.
+La herramienta abre su propia copia y revisa que lo tapado ya no esté.
 
 Reglas:
+- Buscar el texto no basta: en una copia de imágenes nunca aparece. Comprueba también que cada caja sea negra en la copia, y que no haya texto, notas ni datos del documento.
 - Si encuentra algo, no deja guardar y dice en qué página.
+- Si un número o un correo tapado todavía se ve en otra página, o quedó tapado a medias, lo dice y ofrece taparlo ahí.
 - Pide mirar cada página una vez, porque lo que no se tapó sigue ahí.
 
 Comprobación: Se quita a propósito el paso anterior y la herramienta se niega a guardar.
@@ -88,6 +101,8 @@ Una copia nueva, en PDF o imagen, con el botón de compartir del teléfono.
 Reglas:
 - El nombre del archivo es nuevo («documento-tapado»): el original a veces lleva el nombre de la persona.
 - Las páginas salen nítidas al imprimir: 200 puntos por pulgada.
+- El formato inicial es PDF; si solo hay fotos, es imagen. Si se guardan varias páginas como imagen, sale un archivo por página en un .zip.
+- Las fotos conservan su tamaño, hasta 3600 puntos de largo.
 
 Comprobación: La copia abre en otro programa y se lee bien impresa.
 
@@ -113,7 +128,7 @@ De arriba abajo, en un teléfono. En una pantalla ancha, lo mismo con más espac
 - Título: Página 1 de 2
 - Imagen: Estado de cuenta con dos barras negras
 - Opciones para elegir una: Tapar (elegida), Mover, Buscar
-- Nota pequeña: Arrastra sobre lo que quieres tapar.
+- Nota pequeña: Arrastra sobre lo que quieres tapar. Con dos dedos mueves la página.
 - Botón principal: Listo
 
 ### Pantalla 2: Buscar
@@ -122,24 +137,25 @@ De arriba abajo, en un teléfono. En una pantalla ancha, lo mismo con más espac
 
 - Título: Tapar en todas las páginas
 - Campo: Buscar → 4417 2210
-- Fila: Página 1 → 1 vez
-- Fila: Página 2 → 1 vez
+- Fila: Página 1: Cuenta 4417-2210 → tapar
+- Fila: Página 2: Cuenta 4417-2210 → tapar
 - Botón principal: Tapar los 2
 
 ### Pantalla 3: Antes de guardar
 
 ![Antes de guardar](screens/es-3.svg)
 
-- Título: Lo que tapaste ya no está
+- Título: Lo que tapaste ya no está en esta copia
 - Fila: Buscamos «4417 2210» → nada
 - Texto: Mira cada página una vez. Lo que no tapaste sigue ahí.
 - Botón principal: Guardar la copia
-- Botón secundario: Volver a mirar
+- Botón secundario: Seguir tapando
 
 ## Casos difíciles
 
 - Una cara en una foto: Se tapa a mano. No hace falta reconocer caras.
 - Un reflejo, una placa o una pantalla al fondo: Un recordatorio corto en la revisión: «mira también el fondo».
+- Un PDF que su autor protegió contra cambios: Si abre, se puede tapar: la copia es un archivo nuevo. Si pide contraseña, hay que saberla.
 - Un PDF muy largo: Va página por página, mostrando el avance, para no llenar la memoria del teléfono.
 
 ## La prueba final
@@ -150,7 +166,7 @@ Debe salir esto: Debe tapar 2 lugares. En la copia, buscar 4417 no encuentra nad
 
 ## Lo que hay que decidir
 
-- ¿Qué tapas más seguido? Eso va primero en las sugerencias.
+- ¿Qué tapas más seguido? Si es algo fijo, como tu nombre o tu dirección, puede salir siempre en las sugerencias. Si es para mucha gente, deja el orden de arriba.
 
 ## Fuera de la primera versión
 
