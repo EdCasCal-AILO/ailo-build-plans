@@ -97,7 +97,7 @@ Top to bottom, on a phone. On a wide screen, the same with more space.
 - Heading: Clean photos
 - Image: Drop your photo here
 - Main button: Choose photos
-- Small note: The first time it downloads 34 MB.
+- Small note: The first time it downloads 44 MB.
 
 ### Screen 2: Fix
 
@@ -140,6 +140,6 @@ You should see this: The gap in the handle has no background, there's no brown r
 ## Free building blocks that help
 
 - [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) (MIT): running the model
-- [IS-Net (DIS)](https://github.com/xuebinqin/DIS) (Apache-2.0): the cutout model
+- [BiRefNet](https://github.com/ZhengPeng7/BiRefNet) (MIT): the cutout model
 
 This plan is free to use, change and share.

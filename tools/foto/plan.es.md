@@ -97,7 +97,7 @@ De arriba abajo, en un teléfono. En una pantalla ancha, lo mismo con más espac
 - Título: Fotos limpias
 - Imagen: Suelta aquí tu foto
 - Botón principal: Elegir fotos
-- Nota pequeña: La primera vez baja 34 MB.
+- Nota pequeña: La primera vez baja 44 MB.
 
 ### Pantalla 2: Corregir
 
@@ -140,6 +140,6 @@ Debe salir esto: El hueco del asa queda sin fondo, no hay orilla café y sale ce
 ## Piezas libres que ayudan
 
 - [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) (MIT): correr el modelo
-- [IS-Net (DIS)](https://github.com/xuebinqin/DIS) (Apache-2.0): el modelo que recorta
+- [BiRefNet](https://github.com/ZhengPeng7/BiRefNet) (MIT): el modelo que recorta
 
 Este plan se puede usar, cambiar y compartir libremente.
