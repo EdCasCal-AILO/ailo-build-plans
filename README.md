@@ -37,7 +37,7 @@ Each plan says what a tool does, how it looks and how to check it. Leave out wha
 - [Clean photos of what you sell](tools/foto/plan.en.md): For removing a product photo's background and getting it ready for the store, without sending it to any service.
 - [Turn a recording into text](tools/audio/plan.en.md): For turning a meeting, a class or a voice note into text with the time of each line, without uploading the audio.
 - [Make a short video](tools/estudio/plan.en.md): For announcing something or congratulating someone with a video a few seconds long, made from your words and photos.
-- [Cards everyone signs](tools/tarjetas/plan.en.md): For celebrating or saying goodbye to someone with a card hand-signed by several people.
+- [Cards everyone signs](tools/tarjetas/plan.en.md): For celebrating or saying goodbye to someone with a card hand-signed by several people. ([how we made it](tools/tarjetas/guide.en.md))
 
 This plan is free to use, change and share.
 
@@ -76,6 +76,6 @@ Cada plan dice qué hace una herramienta, cómo se ve y cómo comprobarla. Quita
 - [Fotos limpias de lo que vendes](tools/foto/plan.es.md): Para quitar el fondo de una foto de producto y dejarla lista para la tienda, sin mandarla a ningún servicio.
 - [Pasa una grabación a texto](tools/audio/plan.es.md): Para convertir una reunión, una clase o una nota de voz en texto con la hora de cada línea, sin subir el audio.
 - [Haz un video corto](tools/estudio/plan.es.md): Para anunciar algo o felicitar a alguien con un video de unos segundos, hecho con tus palabras y tus fotos.
-- [Tarjetas que se firman entre todos](tools/tarjetas/plan.es.md): Para felicitar o despedir a alguien con una tarjeta firmada a mano por varias personas.
+- [Tarjetas que se firman entre todos](tools/tarjetas/plan.es.md): Para felicitar o despedir a alguien con una tarjeta firmada a mano por varias personas. ([cómo la hicimos](tools/tarjetas/guide.es.md))
 
 Este plan se puede usar, cambiar y compartir libremente.
